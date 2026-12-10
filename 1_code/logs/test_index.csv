@@ -1,0 +1,6 @@
+test_id,started,description,notes,accel_samples,status_rows,accel_file,status_file
+H01,20261209_161332,"everything should be good, sensor on frame, Healthy run",,443406,5498,H01_everything-should-be-good-sensor-on-fram_20261209_161332_accel.csv,H01_everything-should-be-good-sensor-on-fram_20261209_161332_status.csv
+H02,20261209_163020,"test 2, nominal",,396060,4893,H02_test-2-nominal_20261209_163020_accel.csv,H02_test-2-nominal_20261209_163020_status.csv
+H03,20261209_165008,test3 nominal,,441686,5459,H03_test3-nominal_20261209_165008_accel.csv,H03_test3-nominal_20261209_165008_status.csv
+U01,20261209_171756,3g of penny and mold attached 50mm center to center of fan,,131275,1626,U01_3g-of-penny-and-mold-attached-50mm-cente_20261209_171756_accel.csv,U01_3g-of-penny-and-mold-attached-50mm-cente_20261209_171756_status.csv
+U02,20261209_172407,just 0.5g putty this time about 50mm away,,440901,5455,U02_just-0-5g-putty-this-time-about-50mm-awa_20261209_172407_accel.csv,U02_just-0-5g-putty-this-time-about-50mm-awa_20261209_172407_status.csv
